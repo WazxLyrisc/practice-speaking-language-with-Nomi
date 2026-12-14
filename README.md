@@ -56,3 +56,5 @@ License information will be added later.
 ---
 
 *Meet Nomi. Learn, chat, and grow.*
+<!-- A little secret -->
+> Actually, Nomi really likes someone... But that's a secret. 🤫
